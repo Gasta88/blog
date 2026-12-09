@@ -9,16 +9,16 @@ The goal is re-learning: writing each piece is how I consolidate how a project's
 - GitHub Pages, built-in Jekyll, plain Markdown
 - Repo: `Gasta88/blog` (project Pages, served under `/blog/`)
 - URL scheme: `/blog/YYYY/MM/slug/`
-- giscus comments via GitHub Discussions
 - Feed and sitemap via `jekyll-feed` and `jekyll-sitemap`
 
 ## Layout
 
 ```
-_config.yml          site config (URL, permalink, giscus, plugins)
+_config.yml          site config (URL, permalink, plugins)
 _layouts/            default, home, post, page
-_includes/           head, header, footer, comments
+_includes/           head, header, footer
 _posts/              published posts (empty until the first draft)
+drafts/              local-only drafts (git-ignored, excluded from the build)
 templates/post.md    copyable post skeleton (excluded from the build)
 assets/css/style.css hand-written stylesheet
 WRITING.md           voice, post-type, linking, and vetting rules
@@ -26,12 +26,16 @@ WRITING.md           voice, post-type, linking, and vetting rules
 
 ## Write a post
 
-1. Copy `templates/post.md` to `_posts/YYYY-MM-DD-slug.md`.
+1. Copy `templates/post.md` to `drafts/slug.md` and write there.
 2. Fill the front matter: `title`, `date`, `project`, `type`, `tags`.
 3. Read `WRITING.md` first — every post type has one required paragraph.
-4. Preview locally (below), then push to `main`.
+4. When it is ready, move it to `_posts/YYYY-MM-DD-slug.md`, preview locally, then push to `main`.
 
 Future-dated posts are hidden until their date (`future: false`), which is how the December buffer works. To preview them, build with `--future`.
+
+## Drafts
+
+`drafts/` is git-ignored and excluded from the Jekyll build. Keep works-in-progress there; nothing in it reaches GitHub or the published site. Move a piece into `_posts/` only when it is ready.
 
 ## Local preview
 
@@ -56,15 +60,6 @@ docker run --rm -v "$PWD:/srv/jekyll" -w /srv/jekyll jekyll/jekyll:4 jekyll buil
 ## Deploy
 
 Pushing to `main` triggers the built-in GitHub Pages build (Settings → Pages → Deploy from a branch → `main` / `/`). `_config.yml` sets `baseurl: /blog`, so assets and links must go through the `relative_url` filter.
-
-## Comments
-
-giscus is wired in `_includes/comments.html` but hidden until configured:
-
-1. Enable Discussions on `Gasta88/blog`.
-2. Install the <https://github.com/apps/giscus> app for the repo.
-3. Pick a discussion category (the repo currently uses `General`; a dedicated `Comments` category can be created in the UI later).
-4. If the category changes, copy the new `data-repo-id` and `data-category-id` values from <https://giscus.app> into `giscus.repo_id` and `giscus.category_id` in `_config.yml`.
 
 ## License
 

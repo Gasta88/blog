@@ -255,12 +255,6 @@ h2 {
   margin-right: 0.6rem;
 }
 
-.comments {
-  margin-top: 3.5rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--rule);
-}
-
 .empty {
   color: var(--muted);
   margin-top: 2.5rem;

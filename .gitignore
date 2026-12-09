@@ -3,3 +3,6 @@ _site/
 .jekyll-metadata
 .sass-cache/
 .DS_Store
+
+# Local drafts, staged here until their publication time.
+drafts/

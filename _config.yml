@@ -31,24 +31,12 @@ defaults:
     values:
       layout: post
 
-# giscus (GitHub Discussions). Comments are hidden until both IDs are filled.
-giscus:
-  repo: Gasta88/blog
-  repo_id: "R_kgDOWNWKmQ"
-  category: General
-  category_id: "DIC_kwDOWNWKmc4DNFRx"
-  mapping: pathname
-  reactions_enabled: 1
-  emit_metadata: 0
-  input_position: top
-  theme: preferred_color_scheme
-  lang: en
-
 exclude:
   - README.md
   - WRITING.md
   - LICENSE
   - templates
+  - drafts
   - .github
   - node_modules
   - vendor
