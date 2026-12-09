@@ -63,8 +63,8 @@ giscus is wired in `_includes/comments.html` but hidden until configured:
 
 1. Enable Discussions on `Gasta88/blog`.
 2. Install the <https://github.com/apps/giscus> app for the repo.
-3. Create a `Comments` discussion category.
-4. Copy the `data-repo-id` and `data-category-id` values from <https://giscus.app> into `giscus.repo_id` and `giscus.category_id` in `_config.yml`.
+3. Pick a discussion category (the repo currently uses `General`; a dedicated `Comments` category can be created in the UI later).
+4. If the category changes, copy the new `data-repo-id` and `data-category-id` values from <https://giscus.app> into `giscus.repo_id` and `giscus.category_id` in `_config.yml`.
 
 ## License
 

@@ -34,9 +34,9 @@ defaults:
 # giscus (GitHub Discussions). Comments are hidden until both IDs are filled.
 giscus:
   repo: Gasta88/blog
-  repo_id: ""
-  category: Comments
-  category_id: ""
+  repo_id: "R_kgDOWNWKmQ"
+  category: General
+  category_id: "DIC_kwDOWNWKmc4DNFRx"
   mapping: pathname
   reactions_enabled: 1
   emit_metadata: 0
