@@ -1,0 +1,56 @@
+title: Field Notes
+description: "Notes on building, breaking, and re-learning software — by Francesco Gastaldello."
+url: "https://gasta88.github.io"
+baseurl: "/blog"
+lang: en
+timezone: Europe/Rome
+
+author:
+  name: Francesco Gastaldello
+  url: "https://gasta88.github.io/"
+
+# Fixed before post one so a later move into the user-site repo keeps URLs stable.
+permalink: /:year/:month/:title/
+
+# Future-dated buffer posts stay hidden until their date.
+future: false
+show_drafts: false
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+# giscus (GitHub Discussions). Comments are hidden until both IDs are filled.
+giscus:
+  repo: Gasta88/blog
+  repo_id: ""
+  category: Comments
+  category_id: ""
+  mapping: pathname
+  reactions_enabled: 1
+  emit_metadata: 0
+  input_position: top
+  theme: preferred_color_scheme
+  lang: en
+
+exclude:
+  - README.md
+  - WRITING.md
+  - LICENSE
+  - templates
+  - .github
+  - node_modules
+  - vendor
+  - Gemfile
+  - Gemfile.lock

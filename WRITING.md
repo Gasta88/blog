@@ -1,0 +1,67 @@
+# Writing rules
+
+The editorial contract for this blog. These come from the planning page; keep them in sync if the plan changes.
+
+## Shape
+
+- 900–1,400 words. One module or one decision per post.
+- English only.
+- One narrative thread. No tables. Lead with an opinion.
+- Sparse headings: two at most. Continuous narrative, not navigation.
+- Plain-language background before specifics. Visible hedging.
+- Close on a teaser about what is still broken.
+- Humorous, light-hearted, first person. It has to sound like me, not like documentation.
+
+Format reference: <https://www.oliviali.me/freebiotics>.
+
+Caution: self-deprecating works; flippant about a scientific error does not, especially where collaborators may read it. The humour carries the narration, not the mistakes.
+
+## Every post has a type
+
+The type decides the one required paragraph. If that paragraph is empty, the post is narration — not ready.
+
+| Type | Required paragraph |
+| --- | --- |
+| `incident` | what I got wrong |
+| `concept` | what changed between conditions that I didn't predict |
+| `decision` | the rejected alternative and why it lost |
+| `postmortem` | what dropped it |
+
+## Gate
+
+Don't write about a module until I have modified it successfully, or broken it deliberately and predicted the failure.
+
+## Linking
+
+- No commit SHAs in the prose.
+- File links use GitHub permalinks: the commit lives in the URL, the link text stays plain ("the invariant module"), and links don't rot.
+- Example: `[the invariant module](https://github.com/Gasta88/venomtriage/blob/<sha>/src/venomtriage/invariants/)`
+
+## Front matter
+
+```yaml
+title: ""
+date: YYYY-MM-DD
+project: ""
+type: incident | concept | decision | postmortem
+tags: []
+```
+
+`project` and `type` exist so series and type indexes can be generated later without restructuring.
+
+## Publishing and distribution
+
+- Cadence: ~3 weeks, soft. Publish when a piece is ready and the learning landed.
+- Distribution: blog post plus a LinkedIn post. Never sent 1:1.
+- Kill criterion: three posts published by end of March 2027, or stop and keep the portfolio static. If killed, publish the postmortem as post four.
+
+## NDA vetting (before drafting)
+
+- No data, results, or figures derived from protected work.
+- No unpublished methods or analysis choices specific to a collaboration.
+- No claims that identify or characterise collaborators' work.
+- Written OK from the NDA counterparty — self-check alone is not enough.
+  - Venomics collaboration items → Dr Maria
+  - JustPlay items → employer
+- Record the OK (date + who) on the planning page before publishing.
+- No StnIG data or results anywhere.
