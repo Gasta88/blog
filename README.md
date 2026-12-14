@@ -19,6 +19,8 @@ _layouts/            default, home, post, page
 _includes/           head, header, footer
 _posts/              published posts (empty until the first draft)
 drafts/              local-only drafts (git-ignored, excluded from the build)
+assets/drafts/       draft-only figures (git-ignored, served locally for preview)
+assets/img/          published post figures (tracked, deployed)
 templates/post.md    copyable post skeleton (excluded from the build)
 assets/css/style.css hand-written stylesheet
 WRITING.md           voice, post-type, linking, and vetting rules
@@ -26,16 +28,16 @@ WRITING.md           voice, post-type, linking, and vetting rules
 
 ## Write a post
 
-1. Copy `templates/post.md` to `drafts/slug.md` and write there.
+1. Copy `templates/post.md` to `drafts/slug.md` and write there. Put figures in `assets/drafts/` and link them as `/assets/drafts/...`.
 2. Fill the front matter: `title`, `date`, `project`, `type`, `tags`.
 3. Read `WRITING.md` first — every post type has one required paragraph.
-4. When it is ready, move it to `_posts/YYYY-MM-DD-slug.md`, preview locally, then push to `main`.
+4. When it is ready, move the post to `_posts/YYYY-MM-DD-slug.md` and its figures to `assets/img/`, update the links, preview locally, then push both together to `main`.
 
-Future-dated posts are hidden until their date (`future: false`), which is how the December buffer works. To preview them, build with `--future`.
+Future-dated posts are hidden from the rendered site until their date (`future: false`), which is how the December buffer works, but anything in `_posts/` is still visible in the public repo. Keep unpublished pieces in `drafts/` until their date. To preview future-dated posts locally, build with `--future`.
 
 ## Drafts
 
-`drafts/` is git-ignored and excluded from the Jekyll build. Keep works-in-progress there; nothing in it reaches GitHub or the published site. Move a piece into `_posts/` only when it is ready.
+`drafts/` is git-ignored and excluded from the Jekyll build. Keep works-in-progress there; nothing in it reaches GitHub or the published site. Draft figures live in `assets/drafts/`, also git-ignored; Jekyll still copies them into the local build so previews render, while GitHub Pages never sees them. Move a piece into `_posts/` only when it is ready, and move its figures into `assets/img/` in the same commit.
 
 ## Local preview
 

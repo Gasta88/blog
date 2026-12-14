@@ -49,6 +49,12 @@ tags: []
 
 `project` and `type` exist so series and type indexes can be generated later without restructuring.
 
+## Assets
+
+- Draft figures live in `assets/drafts/` (git-ignored) and are linked as `/assets/drafts/...`.
+- When publishing, move the post's figures to `assets/img/`, update the links to `/assets/img/...`, and commit post plus figures together.
+- Never commit a figure that only a draft uses; the repo is public.
+
 ## Publishing and distribution
 
 - Cadence: ~3 weeks, soft. Publish when a piece is ready and the learning landed.
