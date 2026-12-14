@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="470" viewBox="0 0 820 470" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<rect width="820" height="470" fill="#fbfaf7"/>
+<text x="40" y="42" font-size="22" font-weight="700" fill="#222222">An edge is not a step</text>
+<text x="40" y="66" font-size="13" fill="#666666">k counts centre-to-centre steps. Dividing by an edge made k about twice as big.</text>
+<polygon points="392.0,165.0 346.0,244.7 254.0,244.7 208.0,165.0 254.0,85.3 346.0,85.3" fill="#f3d9a8" stroke="#5b7a94" stroke-width="1.6"/>
+<polygon points="392.0,324.3 346.0,404.0 254.0,404.0 208.0,324.3 254.0,244.7 346.0,244.7" fill="#cfe0ec" stroke="#5b7a94" stroke-width="1.6"/>
+<line x1="254.0" y1="244.7" x2="346.0" y2="244.7" stroke="#5b7a94" stroke-width="4" stroke-linecap="round"/>
+<line x1="360.0" y1="244.67433714816835" x2="420.0" y2="244.67433714816835" stroke="#666666" stroke-width="1.6" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="390.0" y="234.7" font-size="13" fill="#222222" text-anchor="middle">edge ≈ 29 m</text>
+<text x="390.0" y="264.7" font-size="11.5" fill="#666666" text-anchor="middle">(code used 25 m)</text>
+<line x1="178.0" y1="165.0" x2="178.0" y2="324.3486742963367" stroke="#c0392b" stroke-width="2.4" marker-start="url(#arrR)" marker-end="url(#arrR)"/>
+<circle cx="300.0" cy="165.0" r="4.5" fill="#c0392b"/>
+<circle cx="300.0" cy="324.3486742963367" r="4.5" fill="#c0392b"/>
+<text x="166.0" y="244.7" font-size="14" fill="#c0392b" text-anchor="end" font-weight="700">one step ≈ 50 m</text>
+<text x="166.0" y="262.7" font-size="11.5" fill="#c0392b" text-anchor="end">what k actually counts</text>
+<rect x="500" y="140" width="286" height="186" rx="8" fill="#ffffff" stroke="#e7e2d8"/>
+<text x="520" y="172" font-size="15" font-weight="700" fill="#222222">one step = √3 × edge</text>
+<text x="520" y="200" font-size="13" fill="#666666">≈ 1.73 × 29 m ≈ 50 m</text>
+<line x1="520" y1="216" x2="738" y2="216" stroke="#e7e2d8"/>
+<text x="520" y="244" font-size="13" fill="#222222">divide 5 km by 25 m &#8594; k = 200</text>
+<text x="520" y="268" font-size="13" fill="#222222">divide 5 km by 50 m &#8594; k = 100</text>
+<text x="520" y="300" font-size="13" fill="#c0392b" font-weight="700">same radius, half the rings</text>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+</svg>
