@@ -24,6 +24,8 @@ assets/img/          published post figures (tracked, deployed)
 templates/post.md    copyable post skeleton (excluded from the build)
 assets/css/style.css hand-written stylesheet
 WRITING.md           voice, post-type, linking, and vetting rules
+SCHEDULING.md        scheduled publishing, installer, and move-to-new-machine steps
+scripts/             post validation and scheduled publish scripts
 ```
 
 ## Write a post
@@ -37,7 +39,7 @@ Future-dated posts are hidden from the rendered site until their date (`future: 
 
 ## Drafts
 
-`drafts/` is git-ignored and excluded from the Jekyll build. Keep works-in-progress there; nothing in it reaches GitHub or the published site. Draft figures live in `assets/drafts/`, also git-ignored; Jekyll still copies them into the local build so previews render, while GitHub Pages never sees them. Move a piece into `_posts/` only when it is ready, and move its figures into `assets/img/` in the same commit.
+`drafts/` is git-ignored and excluded from the Jekyll build. Keep works-in-progress there; nothing in it reaches GitHub or the published site. Draft figures live in `assets/drafts/`, also git-ignored; Jekyll still copies them into the local build so previews render, while GitHub Pages never sees them. Move a piece into `_posts/` only when it is ready, and move its figures into `assets/img/` in the same commit. To publish on the front matter `date` automatically, see `SCHEDULING.md`.
 
 ## Local preview
 
