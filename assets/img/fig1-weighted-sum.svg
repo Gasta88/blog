@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="620" viewBox="0 0 920 620" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<rect width="920" height="620" fill="#fbfaf7"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#5b7a94"/></marker></defs>
+<text x="40.0" y="42.0" font-size="22" font-weight="700" fill="#222222" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">A weighted sum is still a model</text>
+<text x="40.0" y="66.0" font-size="13" font-weight="400" fill="#666666" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Every number below was chosen by hand. Counts, lengths and areas go in; one score comes out.</text>
+<rect x="40.0" y="92.0" width="266.0" height="176.0" rx="10" fill="#ffffff" stroke="#ddd"/>
+<text x="56.0" y="118.0" font-size="14" font-weight="700" fill="#222222" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Count × weight</text>
+<text x="56.0" y="136.0" font-size="11" font-weight="400" fill="#666666" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">12 OSM categories</text>
+<text x="54.0" y="160.0" font-size="10.5" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">walls</text>
+<text x="164.0" y="160.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="end" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">1.0</text>
+<text x="54.0" y="177.0" font-size="10.5" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">steps</text>
+<text x="164.0" y="177.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="end" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">1.0</text>
+<text x="54.0" y="194.0" font-size="10.5" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">rails_fences</text>
+<text x="164.0" y="194.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="end" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.8</text>
+<text x="54.0" y="211.0" font-size="10.5" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">playgrounds</text>
+<text x="164.0" y="211.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="end" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">1.2</text>
+<text x="54.0" y="228.0" font-size="10.5" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">parking</text>
+<text x="164.0" y="228.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="end" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.6</text>
+<text x="54.0" y="245.0" font-size="10.5" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">benches_blocks</text>
+<text x="164.0" y="245.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="end" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.5</text>
+<text x="176.0" y="160.0" font-size="10.5" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">fitness</text>
+<text x="292.0" y="160.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="end" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.7</text>
+<text x="176.0" y="177.0" font-size="10.5" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">bridges</text>
+<text x="292.0" y="177.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="end" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.9</text>
+<text x="176.0" y="194.0" font-size="10.5" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">rocks</text>
+<text x="292.0" y="194.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="end" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.8</text>
+<text x="176.0" y="211.0" font-size="10.5" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">sports_pitches</text>
+<text x="292.0" y="211.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="end" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.7</text>
+<text x="176.0" y="228.0" font-size="10.5" font-weight="400" fill="#c92a2a" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">private_access</text>
+<text x="292.0" y="228.0" font-size="10.5" font-weight="700" fill="#c92a2a" text-anchor="end" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">−1.0</text>
+<text x="176.0" y="245.0" font-size="10.5" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">good_surfaces</text>
+<text x="292.0" y="245.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="end" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.0</text>
+<line x1="173.0" y1="268.0" x2="460.0" y2="312.0" stroke="#b9b2a4" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="327.0" y="92.0" width="266.0" height="176.0" rx="10" fill="#ffffff" stroke="#ddd"/>
+<text x="343.0" y="118.0" font-size="14" font-weight="700" fill="#222222" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Length × weight</text>
+<text x="343.0" y="136.0" font-size="11" font-weight="400" fill="#666666" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">log(1 + metres)</text>
+<text x="343.0" y="160.0" font-size="11" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">walls</text>
+<text x="459.0" y="160.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="start" font-family="Menlo, Consolas, monospace">0.05 × ln(1 + L)</text>
+<text x="343.0" y="177.0" font-size="11" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">steps</text>
+<text x="459.0" y="177.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="start" font-family="Menlo, Consolas, monospace">0.05 × ln(1 + L)</text>
+<text x="343.0" y="194.0" font-size="11" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">rails_fences</text>
+<text x="459.0" y="194.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="start" font-family="Menlo, Consolas, monospace">0.04 × ln(1 + L)</text>
+<text x="343.0" y="211.0" font-size="11" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">bridges</text>
+<text x="459.0" y="211.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="start" font-family="Menlo, Consolas, monospace">0.04 × ln(1 + L)</text>
+<line x1="460.0" y1="268.0" x2="460.0" y2="312.0" stroke="#b9b2a4" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="614.0" y="92.0" width="266.0" height="176.0" rx="10" fill="#ffffff" stroke="#ddd"/>
+<text x="630.0" y="118.0" font-size="14" font-weight="700" fill="#222222" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Area × weight</text>
+<text x="630.0" y="136.0" font-size="11" font-weight="400" fill="#666666" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">log(1 + m²)</text>
+<text x="630.0" y="160.0" font-size="11" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">playgrounds</text>
+<text x="746.0" y="160.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="start" font-family="Menlo, Consolas, monospace">0.30 × ln(1 + A)</text>
+<text x="630.0" y="177.0" font-size="11" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">sports_pitches</text>
+<text x="746.0" y="177.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="start" font-family="Menlo, Consolas, monospace">0.30 × ln(1 + A)</text>
+<text x="630.0" y="194.0" font-size="11" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">parking</text>
+<text x="746.0" y="194.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="start" font-family="Menlo, Consolas, monospace">0.20 × ln(1 + A)</text>
+<text x="630.0" y="211.0" font-size="11" font-weight="400" fill="#444" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">rocks_stones</text>
+<text x="746.0" y="211.0" font-size="10.5" font-weight="700" fill="#5b7a94" text-anchor="start" font-family="Menlo, Consolas, monospace">0.15 × ln(1 + A)</text>
+<line x1="747.0" y1="268.0" x2="460.0" y2="312.0" stroke="#b9b2a4" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="240.0" y="312.0" width="440.0" height="46.0" rx="10" fill="#ffffff" stroke="#5b7a94"/>
+<text x="460.0" y="332.0" font-size="13" font-weight="700" fill="#222222" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">raw score = Σ count·w + log-length·w + log-area·w</text>
+<text x="460.0" y="349.0" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">private_access_penalty is just another term: −1.0 per feature</text>
+<line x1="460.0" y1="358.0" x2="460.0" y2="382.0" stroke="#5b7a94" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="140.0" y="386.0" width="640.0" height="122.0" rx="10" fill="#ffffff" stroke="#ddd"/>
+<text x="164.0" y="413.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">× diversity bonus</text>
+<text x="332.0" y="413.0" font-size="12" font-weight="400" fill="#5b7a94" text-anchor="start" font-family="Menlo, Consolas, monospace">1 + 0.3 × (categories present / 10)</text>
+<text x="164.0" y="444.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">× good surfaces</text>
+<text x="332.0" y="444.0" font-size="12" font-weight="400" fill="#5b7a94" text-anchor="start" font-family="Menlo, Consolas, monospace">1 + 0.15 × (good surfaces / other features)</text>
+<text x="164.0" y="475.0" font-size="12.5" font-weight="700" fill="#222222" text-anchor="start" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">sigmoid</text>
+<text x="332.0" y="475.0" font-size="12" font-weight="400" fill="#5b7a94" text-anchor="start" font-family="Menlo, Consolas, monospace">score = 1 / (1 + e^(−(raw − 2) × 0.5))</text>
+<line x1="460.0" y1="508.0" x2="460.0" y2="530.0" stroke="#5b7a94" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="140.0" y="534.0" width="640.0" height="56.0" rx="10" fill="#fff8eb" stroke="#e3c48f"/>
+<text x="460.0" y="557.0" font-size="13" font-weight="700" fill="#222222" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">spatial blend: 0.9 × own score + 0.1 × mean of six neighbours</text>
+<text x="460.0" y="576.0" font-size="11" font-weight="400" fill="#666666" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">one number in [0, 1] per H3 cell</text>
+<text x="460.0" y="608.0" font-size="10.5" font-weight="400" fill="#888888" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Defaults in rule_based.py (weights, sigmoid) and scorer_pipeline.py (α = 0.9).</text>
+</svg>
