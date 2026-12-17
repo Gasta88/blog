@@ -9,16 +9,15 @@ PLIST="$PLIST_DIR/$LABEL.plist"
 LOG_DIR="$HOME/Library/Logs"
 LOG_FILE="$LOG_DIR/blog-publish.log"
 DOMAIN="gui/$(id -u)"
-HOUR="${PUBLISH_HOUR:-9}"
-MINUTE="${PUBLISH_MINUTE:-7}"
+PUBLISH_TIMES="${PUBLISH_TIMES:-08:00,11:00,14:00,17:00,20:00,23:00}"
 
 usage() {
   cat <<EOF
 Usage: $0 [--install|--uninstall|--status|--run-now]
 
 Install (default) a launchd agent that runs $REPO_ROOT/scripts/publish_due.py
-daily at ${HOUR}:${MINUTE} local time. Set PUBLISH_HOUR and PUBLISH_MINUTE to
-change the schedule.
+at ${PUBLISH_TIMES} local time. Set PUBLISH_TIMES to a comma-separated list
+of HH:MM times to change the schedule.
 EOF
 }
 
@@ -34,20 +33,49 @@ find_python() {
   "$candidate" -c 'import sys; print(sys.executable)'
 }
 
-install_schedule() {
-  if [[ ! "$HOUR" =~ ^[0-9]{1,2}$ ]] || (( HOUR > 23 )); then
-    echo "PUBLISH_HOUR must be 0-23" >&2
+validate_times() {
+  local entry hour minute
+  IFS=',' read -ra entries <<< "$PUBLISH_TIMES"
+  if (( ${#entries[@]} == 0 )); then
+    echo "PUBLISH_TIMES must contain at least one HH:MM time" >&2
     exit 1
   fi
-  if [[ ! "$MINUTE" =~ ^[0-9]{1,2}$ ]] || (( MINUTE > 59 )); then
-    echo "PUBLISH_MINUTE must be 0-59" >&2
-    exit 1
-  fi
+  for entry in "${entries[@]}"; do
+    if [[ ! "$entry" =~ ^([01][0-9]|2[0-3]):[0-5][0-9]$ ]]; then
+      echo "PUBLISH_TIMES entries must use HH:MM format (00:00-23:59): $entry" >&2
+      exit 1
+    fi
+  done
+}
 
-  local python gh_dir path_value
+write_calendar_intervals() {
+  local output_file="$1" entry hour minute
+  IFS=',' read -ra entries <<< "$PUBLISH_TIMES"
+  : > "$output_file"
+  for entry in "${entries[@]}"; do
+    hour="${entry%%:*}"
+    minute="${entry##*:}"
+    cat >> "$output_file" <<EOF
+    <dict>
+      <key>Hour</key>
+      <integer>$((10#$hour))</integer>
+      <key>Minute</key>
+      <integer>$((10#$minute))</integer>
+    </dict>
+EOF
+  done
+}
+
+install_schedule() {
+  validate_times
+
+  local python gh_dir path_value intervals_file
   python="$(find_python)"
   gh_dir="$(dirname "$(command -v gh 2>/dev/null || echo /usr/local/bin/gh)")"
   path_value="$(dirname "$python"):$gh_dir:/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+  intervals_file="$(mktemp)"
+  trap 'rm -f "$intervals_file"' RETURN
+  write_calendar_intervals "$intervals_file"
 
   mkdir -p "$PLIST_DIR" "$LOG_DIR"
   sed \
@@ -56,9 +84,19 @@ install_schedule() {
     -e "s|__PATH__|$path_value|g" \
     -e "s|__HOME__|$HOME|g" \
     -e "s|__LOG_FILE__|$LOG_FILE|g" \
-    -e "s|__HOUR__|$HOUR|g" \
-    -e "s|__MINUTE__|$MINUTE|g" \
-    "$TEMPLATE" > "$PLIST"
+    "$TEMPLATE" | awk -v intervals_file="$intervals_file" '
+      BEGIN {
+        while ((getline line < intervals_file) > 0) {
+          intervals = intervals line ORS
+        }
+        close(intervals_file)
+      }
+      /__CALENDAR_INTERVALS__/ {
+        printf "%s", intervals
+        next
+      }
+      { print }
+    ' > "$PLIST"
 
   launchctl bootout "$DOMAIN/$LABEL" 2>/dev/null || true
   launchctl bootstrap "$DOMAIN" "$PLIST"
@@ -66,7 +104,7 @@ install_schedule() {
 
   echo "Installed $LABEL"
   echo "  repo:  $REPO_ROOT"
-  echo "  time:  $(printf '%02d:%02d' "$HOUR" "$MINUTE") local"
+  echo "  times: $PUBLISH_TIMES local"
   echo "  log:   $LOG_FILE"
   echo "  plist: $PLIST"
 }
@@ -77,9 +115,24 @@ uninstall_schedule() {
   echo "Uninstalled $LABEL (log left at $LOG_FILE)"
 }
 
+installed_schedule() {
+  local schedule_json
+  schedule_json="$(plutil -extract StartCalendarInterval json -o - "$PLIST")"
+  python3 -c '
+import json
+import sys
+
+entries = json.loads(sys.argv[1])
+if isinstance(entries, dict):
+    entries = [entries]
+print(", ".join("%02d:%02d" % (entry["Hour"], entry["Minute"]) for entry in entries))
+' "$schedule_json"
+}
+
 status_schedule() {
   if [[ -f "$PLIST" ]]; then
     echo "plist: $PLIST"
+    echo "times: $(installed_schedule)"
   else
     echo "plist: not installed"
   fi

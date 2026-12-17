@@ -19,12 +19,9 @@
     <string>__HOME__</string>
   </dict>
   <key>StartCalendarInterval</key>
-  <dict>
-    <key>Hour</key>
-    <integer>__HOUR__</integer>
-    <key>Minute</key>
-    <integer>__MINUTE__</integer>
-  </dict>
+  <array>
+__CALENDAR_INTERVALS__
+  </array>
   <key>RunAtLoad</key>
   <false/>
   <key>StandardOutPath</key>

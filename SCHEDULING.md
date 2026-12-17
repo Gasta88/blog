@@ -1,10 +1,10 @@
 # Scheduling posts
 
-Posts are scheduled by the `date` field in their draft front matter. A daily
-local job runs `scripts/publish_due.py`, which publishes drafts whose date is
-today or earlier.
+Posts are scheduled by the `date` field in their draft front matter. A local
+job runs six times a day and executes `scripts/publish_due.py`, which publishes
+drafts whose date is today or earlier.
 
-## What the daily job does
+## What each run does
 
 1. Fetches `origin/main` and removes local drafts whose post is already on
    `main` (and their draft-only figures).
@@ -47,12 +47,12 @@ scripts/install_schedule.sh --status
 ```
 
 The installer writes `~/Library/LaunchAgents/com.gasta88.blog-publish.plist`
-and loads it with `launchd`. It runs daily at **09:07 local time** (Europe/Rome
-on this machine) with logs at `~/Library/Logs/blog-publish.log`. Change the
-time with:
+and loads it with `launchd`. It runs at **08:00, 11:00, 14:00, 17:00, 20:00,
+and 23:00 local time** (Europe/Rome on this machine) with logs at
+`~/Library/Logs/blog-publish.log`. Change the times with:
 
 ```bash
-PUBLISH_HOUR=8 PUBLISH_MINUTE=15 scripts/install_schedule.sh
+PUBLISH_TIMES=09:00,15:00,21:00 scripts/install_schedule.sh
 ```
 
 Other commands:
@@ -62,8 +62,9 @@ scripts/install_schedule.sh --run-now   # trigger immediately
 scripts/install_schedule.sh --uninstall
 ```
 
-`launchd` runs on the next wake if the Mac is asleep at 09:07. If the Mac is
-off for a day, the next run catches up any drafts whose date has passed.
+`launchd` runs on the next wake if the Mac is asleep at a scheduled time. If
+the Mac is off for a day, the next run catches up any drafts whose date has
+passed.
 
 ## Run manually
 
@@ -95,5 +96,5 @@ Use a cron entry or systemd timer that runs the same command from the repo
 root:
 
 ```cron
-7 9 * * * cd /path/to/blog && /usr/bin/python3 scripts/publish_due.py >> "$HOME/blog-publish.log" 2>&1
+0 8,11,14,17,20,23 * * * cd /path/to/blog && /usr/bin/python3 scripts/publish_due.py >> "$HOME/blog-publish.log" 2>&1
 ```
