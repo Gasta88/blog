@@ -4,13 +4,32 @@ The editorial contract for this blog. These come from the planning page; keep th
 
 ## Shape
 
-- 900–1,400 words. One module or one decision per post.
+- 900–1,400 words, aiming for ~1,000–1,150. One module or one decision per post.
 - English only.
-- One narrative thread. No tables. Lead with an opinion.
+- One narrative thread. No tables. Lead with a scene or an opinion.
 - Sparse headings: two at most. Continuous narrative, not navigation.
 - Plain-language background before specifics. Visible hedging.
-- Close on a teaser about what is still broken.
+- Close on a specific teaser about what is still broken, not a catchphrase.
 - Humorous, light-hearted, first person. It has to sound like me, not like documentation.
+- Lunch-break test: a mixed tech/non-tech reader should finish in one sitting, follow the
+  story from prose plus one caption per figure, and never need a table or a stack of
+  numbers to get the point.
+- Number density: keep 3–5 anchor numbers per paragraph. Supporting counts, coordinates
+  and method details go in footnotes or figure captions.
+- Tics are rationed: at most a couple of `actually`, `quietly`, `still`, `honest` and
+  `What…` openings per post.
+
+## Figures
+
+- At most three per post; a fourth needs to earn its place as a glanceable diagram.
+- One idea per figure. The caption carries the claim; do not repeat an in-figure
+  title/subtitle in the caption or the prose.
+- Canvas 680–760 px wide; SVG labels at least 14 px, ticks at least 12.5 px, so they
+  render at ~12 px or more in the ~747 px desktop content column.
+- Keep to a handful of labels: if the figure needs a legend and three annotations to be
+  understood, move it to a footnote or cut it.
+- Every figure has alt text, and the SVG carries `<title>`/`<desc>` for accessibility.
+- SVG budget ~50 KB; photos ~300 KB. No orphaned assets in `assets/img/`.
 
 Format reference: <https://www.oliviali.me/freebiotics>.
 
