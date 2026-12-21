@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="470" viewBox="0 0 700 470" role="img" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<title>The three simulated pump sites in Kenya</title>
+<desc>Map of Kenya with marks at Kisumu, Nairobi and Mombasa.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#5b7a94"/></marker></defs>
+<rect width="700" height="470" fill="#fbfaf7"/>
+<polygon points="456.2,272.7 475.6,299.7 452.7,312.8 444.6,326.4 432.3,328.8 427.7,351.9 417.2,365.1 410.8,386.9 397.6,397.8 350.6,365.0 348.3,346.0 229.5,279.3 224.0,275.7 223.7,241.0 233.1,227.7 249.2,206.0 261.1,182.1 246.7,144.5 242.9,128.1 227.3,105.3 247.5,85.8 269.7,64.2 286.7,69.7 286.7,88.1 297.9,98.8 320.7,98.8 362.2,126.7 372.5,127.0 380.2,126.1 387.4,129.9 409.3,132.4 419.0,118.8 448.9,105.1 462.1,116.2 484.5,116.2 455.8,153.3 456.2,272.7" fill="#e7eef2" stroke="#5b7a94" stroke-width="1.8"/>
+<circle cx="252.3" cy="247.6" r="8.5" fill="#fbfaf7" fill-opacity="1.00" stroke="none" stroke-width="0"/>
+<circle cx="252.3" cy="247.6" r="5.5" fill="#9a6414" fill-opacity="1.00" stroke="none" stroke-width="0"/>
+<text x="265.3" y="252.6" font-size="15" font-weight="600" fill="#9a6414" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif" style="paint-order:stroke; stroke:#fbfaf7; stroke-width:4px; stroke-linejoin:round">Kisumu</text>
+<circle cx="319.4" cy="286.7" r="8.5" fill="#fbfaf7" fill-opacity="1.00" stroke="none" stroke-width="0"/>
+<circle cx="319.4" cy="286.7" r="5.5" fill="#2f5d7c" fill-opacity="1.00" stroke="none" stroke-width="0"/>
+<text x="332.4" y="291.7" font-size="15" font-weight="600" fill="#2f5d7c" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif" style="paint-order:stroke; stroke:#fbfaf7; stroke-width:4px; stroke-linejoin:round">Nairobi</text>
+<circle cx="412.8" cy="377.0" r="8.5" fill="#fbfaf7" fill-opacity="1.00" stroke="none" stroke-width="0"/>
+<circle cx="412.8" cy="377.0" r="5.5" fill="#3f7a52" fill-opacity="1.00" stroke="none" stroke-width="0"/>
+<text x="399.8" y="382.0" font-size="15" font-weight="600" fill="#3f7a52" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif" style="paint-order:stroke; stroke:#fbfaf7; stroke-width:4px; stroke-linejoin:round">Mombasa</text>
+<text x="674.0" y="448.0" font-size="13" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">coordinates from the simulator config</text>
+</svg>
