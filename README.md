@@ -6,7 +6,7 @@ The goal is re-learning: writing each piece is how I consolidate how a project's
 
 ## Stack
 
-- GitHub Pages, built-in Jekyll, plain Markdown
+- GitHub Pages, Jekyll via GitHub Actions, plain Markdown
 - Repo: `Gasta88/blog` (project Pages, served under `/blog/`)
 - URL scheme: `/blog/YYYY/MM/slug/`
 - Feed and sitemap via `jekyll-feed` and `jekyll-sitemap`
@@ -17,15 +17,15 @@ The goal is re-learning: writing each piece is how I consolidate how a project's
 _config.yml          site config (URL, permalink, plugins)
 _layouts/            default, home, post, page
 _includes/           head, header, footer
-_posts/              published posts (empty until the first draft)
+_posts/              published and scheduled posts
 drafts/              local-only drafts (git-ignored, excluded from the build)
 assets/drafts/       draft-only figures (git-ignored, served locally for preview)
 assets/img/          published post figures (tracked, deployed)
 templates/post.md    copyable post skeleton (excluded from the build)
 assets/css/style.css hand-written stylesheet
 WRITING.md           voice, post-type, linking, and vetting rules
-SCHEDULING.md        scheduled publishing, installer, and move-to-new-machine steps
-scripts/             post validation and scheduled publish scripts
+SCHEDULING.md        scheduled publishing via GitHub Actions
+scripts/             post validation
 ```
 
 ## Write a post
@@ -33,13 +33,13 @@ scripts/             post validation and scheduled publish scripts
 1. Copy `templates/post.md` to `drafts/slug.md` and write there. Put figures in `assets/drafts/` and link them as `/assets/drafts/...`.
 2. Fill the front matter: `title`, `date`, `project`, `type`, `tags`.
 3. Read `WRITING.md` first — every post type has one required paragraph.
-4. When it is ready, move the post to `_posts/YYYY-MM-DD-slug.md` and its figures to `assets/img/`, update the links, preview locally, then push both together to `main`.
+4. When it is approved, move the post to `_posts/YYYY-MM-DD-slug.md` and its figures to `assets/img/`, update the links, preview locally, then push both together to `main`. The filename date must match the `date` front matter field.
 
-Future-dated posts are hidden from the rendered site until their date (`future: false`), which is how the December buffer works, but anything in `_posts/` is still visible in the public repo. Keep unpublished pieces in `drafts/` until their date. To preview future-dated posts locally, build with `--future`.
+Future-dated posts are hidden from the rendered site until their date (`future: false`). The daily GitHub Actions build reveals them on their date, and each push to `main` triggers an immediate build. Anything in `_posts/` is visible in the public repo, so keep unpublished pieces in `drafts/` until they are approved. To preview future-dated posts locally, build with `--future`.
 
 ## Drafts
 
-`drafts/` is git-ignored and excluded from the Jekyll build. Keep works-in-progress there; nothing in it reaches GitHub or the published site. Draft figures live in `assets/drafts/`, also git-ignored; Jekyll still copies them into the local build so previews render, while GitHub Pages never sees them. Move a piece into `_posts/` only when it is ready, and move its figures into `assets/img/` in the same commit. To publish on the front matter `date` automatically, see `SCHEDULING.md`.
+`drafts/` is git-ignored and excluded from the Jekyll build. Keep works-in-progress there; nothing in it reaches GitHub or the published site. Draft figures live in `assets/drafts/`, also git-ignored; Jekyll still copies them into the local build so previews render, while GitHub Pages never sees them. Move a piece into `_posts/` only when it is approved, and move its figures into `assets/img/` in the same commit. To schedule it for its front matter `date`, see `SCHEDULING.md`.
 
 ## Local preview
 
@@ -63,7 +63,7 @@ docker run --rm -v "$PWD:/srv/jekyll" -w /srv/jekyll jekyll/jekyll:4 jekyll buil
 
 ## Deploy
 
-Pushing to `main` triggers the built-in GitHub Pages build (Settings → Pages → Deploy from a branch → `main` / `/`). `_config.yml` sets `baseurl: /blog`, so assets and links must go through the `relative_url` filter.
+Pushing to `main` triggers `.github/workflows/pages.yml`, which validates posts, builds with `actions/jekyll-build-pages`, and deploys to GitHub Pages. The workflow also runs daily at 00:17 UTC to reveal posts on their date, and can be triggered manually with `workflow_dispatch`. Repository Settings → Pages → Source must be set to **GitHub Actions**. `_config.yml` sets `baseurl: /blog`, so assets and links must go through the `relative_url` filter.
 
 ## License
 
