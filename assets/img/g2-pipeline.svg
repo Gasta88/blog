@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" role="img" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<title>Solar pump pipeline with two dead-letter paths</title>
+<desc>Simulator publishes through RabbitMQ to a Flink job. Valid records branch to raw_telemetry, valid.telemetry and 1m/5m aggregated_metrics; parse errors and validation errors both route to dlq_records and dlq.invalid.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#5b7a94"/></marker></defs>
+<rect width="720" height="340" fill="#fbfaf7"/>
+<marker id="arrowRed" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#c92a2a"/></marker>
+<rect x="18.0" y="130.0" width="116.0" height="70.0" rx="10" fill="#cfe0ec" stroke="none"/>
+<text x="76.0" y="156.0" font-size="15" font-weight="600" fill="#222222" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Simulator</text>
+<text x="76.0" y="178.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">3 pumps</text>
+<text x="76.0" y="196.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">every 5 s</text>
+<rect x="154.0" y="130.0" width="154.0" height="70.0" rx="10" fill="#f3d9a8" stroke="none"/>
+<text x="231.0" y="156.0" font-size="15" font-weight="600" fill="#222222" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">RabbitMQ</text>
+<text x="231.0" y="177.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">iot.data exchange</text>
+<text x="231.0" y="195.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">telemetry.raw queue</text>
+<rect x="338.0" y="70.0" width="172.0" height="190.0" rx="10" fill="#cfe0ec" stroke="none"/>
+<text x="424.0" y="96.0" font-size="15" font-weight="600" fill="#222222" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Flink job</text>
+<text x="424.0" y="124.0" font-size="14" font-weight="400" fill="#222222" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">parse JSON</text>
+<text x="424.0" y="148.0" font-size="14" font-weight="400" fill="#222222" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">10 s watermark</text>
+<text x="424.0" y="172.0" font-size="14" font-weight="400" fill="#222222" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">validate</text>
+<text x="424.0" y="212.0" font-size="14" font-weight="400" fill="#c92a2a" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">parse errors</text>
+<text x="424.0" y="233.0" font-size="14" font-weight="400" fill="#c92a2a" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">validation errors</text>
+<rect x="552.0" y="30.0" width="150.0" height="54.0" rx="10" fill="#ffffff" stroke="none"/>
+<text x="627.0" y="53.0" font-size="15" font-weight="600" fill="#222222" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">raw_telemetry</text>
+<text x="627.0" y="73.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">TimescaleDB</text>
+<rect x="552.0" y="96.0" width="150.0" height="54.0" rx="10" fill="#ffffff" stroke="none"/>
+<text x="627.0" y="119.0" font-size="15" font-weight="600" fill="#222222" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">valid.telemetry</text>
+<text x="627.0" y="139.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">RabbitMQ queue</text>
+<rect x="552.0" y="162.0" width="150.0" height="64.0" rx="10" fill="#ffffff" stroke="none"/>
+<text x="627.0" y="186.0" font-size="15" font-weight="600" fill="#222222" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">aggregated_metrics</text>
+<text x="627.0" y="208.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">1m + 5m windows</text>
+<rect x="552.0" y="244.0" width="150.0" height="70.0" rx="10" fill="#f7d9d9" stroke="none"/>
+<text x="627.0" y="269.0" font-size="15" font-weight="600" fill="#222222" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Dead-letter queue</text>
+<text x="627.0" y="290.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">dlq_records</text>
+<text x="627.0" y="308.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">dlq.invalid</text>
+<line x1="134.0" y1="165.0" x2="152.0" y2="165.0" stroke="#5b7a94" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="308.0" y1="165.0" x2="336.0" y2="165.0" stroke="#5b7a94" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="510.0" y1="158.0" x2="550.0" y2="57.0" stroke="#5b7a94" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="510.0" y1="165.0" x2="550.0" y2="123.0" stroke="#5b7a94" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="510.0" y1="172.0" x2="550.0" y2="194.0" stroke="#5b7a94" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M 466 260 L 466 279 L 548 279" fill="none" stroke="#c92a2a" stroke-width="1.8" marker-end="url(#arrowRed)"/>
+</svg>
