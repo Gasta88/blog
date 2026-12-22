@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="390" viewBox="0 0 720 390" role="img" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<title>Annotator form categories against the scorer keys</title>
+<desc>The annotator form asks for six categories: walls, rails, gaps, stairs, vaults, open spaces. The scorer reads twelve keys; only walls overlaps by name.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#5b7a94"/></marker></defs>
+<rect width="720" height="390" fill="#fbfaf7"/>
+<text x="36.0" y="42.0" font-size="20" font-weight="700" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">The form asked for categories the scorer never heard of</text>
+<rect x="24.0" y="76.0" width="250.0" height="240.0" rx="12" fill="#ffffff" stroke="#e3ded4"/>
+<text x="42.0" y="108.0" font-size="16" font-weight="700" fill="#2f5d7c" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Annotator form (6)</text>
+<rect x="40.0" y="134.0" width="218.0" height="24.0" rx="5" fill="#dcebdd" stroke="#3f7a52"/>
+<text x="50.0" y="151.0" font-size="13.5" font-weight="600" fill="#3f7a52" text-anchor="start" font-family="Menlo, Consolas, monospace">walls</text>
+<rect x="40.0" y="162.0" width="218.0" height="24.0" rx="5" fill="#ffffff" stroke="#e3ded4"/>
+<text x="50.0" y="179.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="Menlo, Consolas, monospace">rails</text>
+<rect x="40.0" y="190.0" width="218.0" height="24.0" rx="5" fill="#ffffff" stroke="#e3ded4"/>
+<text x="50.0" y="207.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="Menlo, Consolas, monospace">gaps</text>
+<rect x="40.0" y="218.0" width="218.0" height="24.0" rx="5" fill="#ffffff" stroke="#e3ded4"/>
+<text x="50.0" y="235.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="Menlo, Consolas, monospace">stairs</text>
+<rect x="40.0" y="246.0" width="218.0" height="24.0" rx="5" fill="#ffffff" stroke="#e3ded4"/>
+<text x="50.0" y="263.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="Menlo, Consolas, monospace">vaults</text>
+<rect x="40.0" y="274.0" width="218.0" height="24.0" rx="5" fill="#ffffff" stroke="#e3ded4"/>
+<text x="50.0" y="291.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="Menlo, Consolas, monospace">open_spaces</text>
+<rect x="290.0" y="76.0" width="406.0" height="240.0" rx="12" fill="#ffffff" stroke="#e3ded4"/>
+<text x="308.0" y="108.0" font-size="16" font-weight="700" fill="#2f5d7c" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Scorer reads (12 keys)</text>
+<rect x="306.0" y="128.0" width="180.0" height="24.0" rx="5" fill="#dcebdd" stroke="#3f7a52"/>
+<text x="313.0" y="145.0" font-size="13" font-weight="700" fill="#3f7a52" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">walls</text>
+<rect x="498.0" y="128.0" width="180.0" height="24.0" rx="5" fill="#ffffff" stroke="#e3ded4"/>
+<text x="505.0" y="145.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">steps</text>
+<rect x="306.0" y="158.0" width="180.0" height="24.0" rx="5" fill="#ffffff" stroke="#e3ded4"/>
+<text x="313.0" y="175.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">rails_fences</text>
+<rect x="498.0" y="158.0" width="180.0" height="24.0" rx="5" fill="#ffffff" stroke="#e3ded4"/>
+<text x="505.0" y="175.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">playgrounds</text>
+<rect x="306.0" y="188.0" width="180.0" height="24.0" rx="5" fill="#ffffff" stroke="#e3ded4"/>
+<text x="313.0" y="205.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">parking</text>
+<rect x="498.0" y="188.0" width="180.0" height="24.0" rx="5" fill="#ffffff" stroke="#e3ded4"/>
+<text x="505.0" y="205.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">benches_blocks</text>
+<rect x="306.0" y="218.0" width="180.0" height="24.0" rx="5" fill="#ffffff" stroke="#e3ded4"/>
+<text x="313.0" y="235.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">fitness_stations</text>
+<rect x="498.0" y="218.0" width="180.0" height="24.0" rx="5" fill="#ffffff" stroke="#e3ded4"/>
+<text x="505.0" y="235.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">private_access_penalty</text>
+<rect x="306.0" y="248.0" width="180.0" height="24.0" rx="5" fill="#ffffff" stroke="#e3ded4"/>
+<text x="313.0" y="265.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">bridges</text>
+<rect x="498.0" y="248.0" width="180.0" height="24.0" rx="5" fill="#ffffff" stroke="#e3ded4"/>
+<text x="505.0" y="265.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">rocks_stones</text>
+<rect x="306.0" y="278.0" width="180.0" height="24.0" rx="5" fill="#ffffff" stroke="#e3ded4"/>
+<text x="313.0" y="295.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">sports_pitches</text>
+<rect x="498.0" y="278.0" width="180.0" height="24.0" rx="5" fill="#ffffff" stroke="#e3ded4"/>
+<text x="505.0" y="295.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">good_surfaces</text>
+<text x="36.0" y="350.0" font-size="15" font-weight="700" fill="#3f7a52" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Only walls matches by name.</text>
+<text x="36.0" y="374.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">21 controls per label · the H3 index still has to be copied by hand.</text>
+</svg>

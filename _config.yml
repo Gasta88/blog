@@ -12,7 +12,7 @@ author:
 # Fixed before post one so a later move into the user-site repo keeps URLs stable.
 permalink: /:year/:month/:title/
 
-# Future-dated buffer posts stay hidden until their date.
+# Future-dated posts stay hidden until their date; the scheduled Pages build reveals them.
 future: false
 show_drafts: false
 

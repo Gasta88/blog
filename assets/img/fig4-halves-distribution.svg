@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430" role="img" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<title>Half-splits: the chosen scale wanders, the offset stays pinned</title>
+<desc>Histogram of the scale chosen across all 12,870 seven/eight half-splits; the offset was 5.0 in 12,855 fits.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#5b7a94"/></marker></defs>
+<rect width="720" height="430" fill="#fbfaf7"/>
+<text x="36.0" y="42.0" font-size="20" font-weight="700" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Half the labels: the scale wanders</text>
+<text x="36.0" y="66.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">12,870 half-splits; offset was 5.0 in 12,855 of them.</text>
+<line x1="74.0" y1="352.0" x2="676.0" y2="352.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="64.0" y="357.0" font-size="13" font-weight="400" fill="#5f5b54" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0</text>
+<line x1="74.0" y1="224.0" x2="676.0" y2="224.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="64.0" y="229.0" font-size="13" font-weight="400" fill="#5f5b54" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">1,238</text>
+<line x1="74.0" y1="96.0" x2="676.0" y2="96.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="64.0" y="101.0" font-size="13" font-weight="400" fill="#5f5b54" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2,477</text>
+<rect x="79.0" y="347.6" width="40.2" height="4.4" rx="3" fill="#9db8ca" stroke="none"/>
+<text x="99.1" y="374.0" font-size="13" font-weight="400" fill="#5f5b54" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.15</text>
+<rect x="129.2" y="287.6" width="40.2" height="64.4" rx="3" fill="#9db8ca" stroke="none"/>
+<rect x="179.3" y="195.7" width="40.2" height="156.3" rx="3" fill="#9db8ca" stroke="none"/>
+<text x="199.4" y="374.0" font-size="13" font-weight="400" fill="#5f5b54" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.25</text>
+<rect x="229.5" y="113.3" width="40.2" height="238.7" rx="3" fill="#9db8ca" stroke="none"/>
+<rect x="279.7" y="100.9" width="40.2" height="251.1" rx="3" fill="#2f5d7c" stroke="none"/>
+<text x="299.7" y="374.0" font-size="13" font-weight="400" fill="#5f5b54" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.35</text>
+<rect x="329.8" y="96.0" width="40.2" height="256.0" rx="3" fill="#9db8ca" stroke="none"/>
+<rect x="380.0" y="176.6" width="40.2" height="175.4" rx="3" fill="#9db8ca" stroke="none"/>
+<text x="400.1" y="374.0" font-size="13" font-weight="400" fill="#5f5b54" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.45</text>
+<rect x="430.2" y="243.4" width="40.2" height="108.6" rx="3" fill="#9db8ca" stroke="none"/>
+<rect x="480.3" y="301.3" width="40.2" height="50.7" rx="3" fill="#9db8ca" stroke="none"/>
+<text x="500.4" y="374.0" font-size="13" font-weight="400" fill="#5f5b54" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.55</text>
+<rect x="530.5" y="333.8" width="40.2" height="18.2" rx="3" fill="#9db8ca" stroke="none"/>
+<rect x="580.7" y="346.8" width="40.2" height="5.2" rx="3" fill="#9db8ca" stroke="none"/>
+<text x="600.8" y="374.0" font-size="13" font-weight="400" fill="#5f5b54" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.65</text>
+<rect x="630.8" y="351.0" width="40.2" height="1.0" rx="3" fill="#9db8ca" stroke="none"/>
+<line x1="74.0" y1="352.0" x2="676.0" y2="352.0" stroke="#e3ded4" stroke-width="1"/>
+<text x="375.0" y="410.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">chosen scale</text>
+<text x="292.9" y="88.0" font-size="14" font-weight="600" fill="#2f5d7c" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">median 0.35</text>
+<line x1="292.9" y1="94.0" x2="292.9" y2="352.0" stroke="#2f5d7c" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="74.0" y="392.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">range 0.15–0.70  ·  middle 80%: 0.25–0.50</text>
+</svg>

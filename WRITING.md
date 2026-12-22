@@ -77,6 +77,7 @@ tags: []
 ## Publishing and distribution
 
 - Cadence: ~3 weeks, soft. Publish when a piece is ready and the learning landed.
+- Scheduling: move approved pieces into `_posts/YYYY-MM-DD-slug.md` with figures in `assets/img/`; future-dated posts stay hidden until their date and are revealed by the daily GitHub Actions build. See `SCHEDULING.md`.
 - Distribution: blog post plus a LinkedIn post. Never sent 1:1.
 - Kill criterion: three posts published by end of March 2027, or stop and keep the portfolio static. If killed, publish the postmortem as post four.
 

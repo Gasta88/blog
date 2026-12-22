@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<title>A fake database returns invented rows while a real database refuses the broken query</title>
+<desc>Fake database returns rows you invented and passes; the real PostGIS database refuses the broken query, the code swallows the error, and the score falls back to the empty-cell value 0.268941.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#5b7a94"/></marker></defs>
+<rect width="720" height="300" fill="#fbfaf7"/>
+<rect x="24.0" y="72.0" width="306.0" height="190.0" rx="12" fill="#ffffff" stroke="#e3ded4"/>
+<text x="44.0" y="108.0" font-size="18" font-weight="700" fill="#2f5d7c" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Fake database</text>
+<text x="44.0" y="140.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">returns the rows you invented</text>
+<text x="44.0" y="166.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">never runs your SQL</text>
+<rect x="44.0" y="200.0" width="246.0" height="38.0" rx="8" fill="#dcebdd" stroke="none"/>
+<text x="56.0" y="225.0" font-size="14" font-weight="700" fill="#3f7a52" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">5 mocked tests pass</text>
+<rect x="390.0" y="72.0" width="306.0" height="190.0" rx="12" fill="#ffffff" stroke="#e3ded4"/>
+<text x="410.0" y="108.0" font-size="18" font-weight="700" fill="#c92a2a" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Real PostGIS</text>
+<text x="410.0" y="140.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">runs the SQL and refuses it</text>
+<text x="410.0" y="166.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">my code swallows the error</text>
+<rect x="410.0" y="200.0" width="266.0" height="38.0" rx="8" fill="#f3d9a8" stroke="none"/>
+<text x="422.0" y="225.0" font-size="14" font-weight="700" fill="#9a6414" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">empty hexagon → 0.268941</text>
+</svg>
