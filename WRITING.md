@@ -21,7 +21,7 @@ The editorial contract for this blog. These come from the planning page; keep th
 
 ## Figures
 
-- At most three per post; a fourth needs to earn its place as a glanceable diagram.
+- No fixed count; every figure needs to earn its place as a glanceable diagram.
 - One idea per figure. The caption carries the claim; do not repeat an in-figure
   title/subtitle in the caption or the prose.
 - Canvas 680–760 px wide; SVG labels at least 14 px, ticks at least 12.5 px, so they
