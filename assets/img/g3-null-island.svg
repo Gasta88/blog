@@ -37,6 +37,6 @@
 <circle cx="211.3" cy="140.0" r="11.0" fill="#c92a2a" fill-opacity="0.25" stroke="none" stroke-width="0"/>
 <circle cx="211.3" cy="140.0" r="6.0" fill="#c92a2a" fill-opacity="1.00" stroke="none" stroke-width="0"/>
 <text x="195.3" y="128.0" font-size="14.5" font-weight="600" fill="#c92a2a" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif" style="paint-order:stroke; stroke:#fbfaf7; stroke-width:4px">8 rows at 0, 0</text>
-<text x="195.3" y="148.0" font-size="13" font-weight="400" fill="#5f5b54" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">region NULL</text>
-<text x="700.0" y="384.0" font-size="13" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Gulf of Guinea — no pumps here</text>
+<text x="195.3" y="148.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">region NULL</text>
+<text x="700.0" y="384.0" font-size="14" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Gulf of Guinea — no pumps here</text>
 </svg>
