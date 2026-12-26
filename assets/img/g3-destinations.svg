@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="500" viewBox="0 0 740 500" role="img" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<title>Where each injected fault actually landed</title>
+<desc>Six injected fault types on the left, three pipeline destinations on the right. Edge thickness is the counted number of messages. High vibration, out of range and structural corruption reach the dead-letter queues; pump offline, stuck sensor and a minority of missing-field and corruption rows are accepted into the clean table.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#5b7a94"/></marker></defs>
+<rect width="740" height="500" fill="#fbfaf7"/>
+<rect x="484.0" y="96.0" width="232.0" height="84.0" rx="10" fill="#f7d9d9" stroke="#c92a2a"/>
+<text x="502.0" y="128.0" font-size="16" font-weight="600" fill="#c92a2a" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">parse DLQ</text>
+<text x="502.0" y="150.0" font-size="13.5" font-weight="400" fill="#5f5b54" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">unparseable JSON</text>
+<text x="700.0" y="128.0" font-size="15" font-weight="600" fill="#c92a2a" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">49 rows</text>
+<rect x="484.0" y="214.0" width="232.0" height="84.0" rx="10" fill="#f3d9a8" stroke="#9a6414"/>
+<text x="502.0" y="246.0" font-size="16" font-weight="600" fill="#9a6414" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">validation DLQ</text>
+<text x="502.0" y="268.0" font-size="13.5" font-weight="400" fill="#5f5b54" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">schema or range failure</text>
+<text x="700.0" y="246.0" font-size="15" font-weight="600" fill="#9a6414" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">81 rows</text>
+<rect x="484.0" y="332.0" width="232.0" height="84.0" rx="10" fill="#dcebdd" stroke="#3f7a52"/>
+<text x="502.0" y="364.0" font-size="16" font-weight="600" fill="#3f7a52" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">raw_telemetry</text>
+<text x="502.0" y="386.0" font-size="13.5" font-weight="400" fill="#5f5b54" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">accepted as a good reading</text>
+<text x="700.0" y="364.0" font-size="15" font-weight="600" fill="#3f7a52" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">156 rows</text>
+<rect x="24.0" y="40.0" width="232.0" height="58.0" rx="9" fill="#ffffff" stroke="#e3ded4"/>
+<text x="38.0" y="63.0" font-size="14.5" font-weight="600" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">high vibration</text>
+<text x="242.0" y="63.0" font-size="13" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">25 sent</text>
+<text x="38.0" y="85.0" font-size="13" font-weight="600" fill="#9a6414" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">25 valid</text>
+<path d="M 256.0 69.0 C 370.0 69.0, 370.0 256.0, 481.0 256.0" fill="none" stroke="#9a6414" stroke-width="2.267768595041322" stroke-opacity="0.62"/>
+<rect x="24.0" y="112.0" width="232.0" height="58.0" rx="9" fill="#ffffff" stroke="#e3ded4"/>
+<text x="38.0" y="135.0" font-size="14.5" font-weight="600" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">out of range</text>
+<text x="242.0" y="135.0" font-size="13" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">25 sent</text>
+<text x="38.0" y="157.0" font-size="13" font-weight="600" fill="#9a6414" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">25 valid</text>
+<path d="M 256.0 141.0 C 370.0 141.0, 370.0 256.0, 481.0 256.0" fill="none" stroke="#9a6414" stroke-width="2.267768595041322" stroke-opacity="0.62"/>
+<rect x="24.0" y="184.0" width="232.0" height="58.0" rx="9" fill="#ffffff" stroke="#e3ded4"/>
+<text x="38.0" y="207.0" font-size="14.5" font-weight="600" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">structural corruption</text>
+<text x="242.0" y="207.0" font-size="13" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">65 sent</text>
+<text x="38.0" y="229.0" font-size="13" font-weight="600" fill="#c92a2a" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">49 parse</text>
+<text x="89.2" y="229.0" font-size="13" font-weight="400" fill="#8a857c" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">·</text>
+<text x="100.2" y="229.0" font-size="13" font-weight="600" fill="#9a6414" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">10 valid</text>
+<text x="151.4" y="229.0" font-size="13" font-weight="400" fill="#8a857c" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">·</text>
+<text x="162.4" y="229.0" font-size="13" font-weight="600" fill="#3f7a52" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">6 clean</text>
+<path d="M 256.0 213.0 C 370.0 213.0, 370.0 138.0, 481.0 138.0" fill="none" stroke="#c92a2a" stroke-width="3.1008264462809914" stroke-opacity="0.62"/>
+<path d="M 256.0 213.0 C 370.0 213.0, 370.0 256.0, 481.0 256.0" fill="none" stroke="#9a6414" stroke-width="1.7471074380165288" stroke-opacity="0.28"/>
+<path d="M 256.0 213.0 C 370.0 213.0, 370.0 374.0, 481.0 374.0" fill="none" stroke="#3f7a52" stroke-width="1.6082644628099172" stroke-opacity="0.28"/>
+<rect x="24.0" y="256.0" width="232.0" height="58.0" rx="9" fill="#ffffff" stroke="#e3ded4"/>
+<text x="38.0" y="279.0" font-size="14.5" font-weight="600" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">missing field</text>
+<text x="242.0" y="279.0" font-size="13" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">25 sent</text>
+<text x="38.0" y="301.0" font-size="13" font-weight="600" fill="#9a6414" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">21 valid</text>
+<text x="89.2" y="301.0" font-size="13" font-weight="400" fill="#8a857c" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">·</text>
+<text x="100.2" y="301.0" font-size="13" font-weight="600" fill="#3f7a52" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">4 clean</text>
+<path d="M 256.0 285.0 C 370.0 285.0, 370.0 256.0, 481.0 256.0" fill="none" stroke="#9a6414" stroke-width="2.128925619834711" stroke-opacity="0.62"/>
+<path d="M 256.0 285.0 C 370.0 285.0, 370.0 374.0, 481.0 374.0" fill="none" stroke="#3f7a52" stroke-width="1.5388429752066115" stroke-opacity="0.28"/>
+<rect x="24.0" y="328.0" width="232.0" height="58.0" rx="9" fill="#ffffff" stroke="#e3ded4"/>
+<text x="38.0" y="351.0" font-size="14.5" font-weight="600" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">pump offline</text>
+<text x="242.0" y="351.0" font-size="13" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">25 sent</text>
+<text x="38.0" y="373.0" font-size="13" font-weight="600" fill="#3f7a52" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">25 clean</text>
+<path d="M 256.0 357.0 C 370.0 357.0, 370.0 374.0, 481.0 374.0" fill="none" stroke="#3f7a52" stroke-width="2.267768595041322" stroke-opacity="0.62"/>
+<rect x="24.0" y="400.0" width="232.0" height="58.0" rx="9" fill="#ffffff" stroke="#e3ded4"/>
+<text x="38.0" y="423.0" font-size="14.5" font-weight="600" fill="#222222" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">stuck sensor</text>
+<text x="242.0" y="423.0" font-size="13" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">121 sent</text>
+<text x="38.0" y="445.0" font-size="13" font-weight="600" fill="#3f7a52" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">121 clean</text>
+<path d="M 256.0 429.0 C 370.0 429.0, 370.0 374.0, 481.0 374.0" fill="none" stroke="#3f7a52" stroke-width="5.6" stroke-opacity="0.62"/>
+<text x="716.0" y="484.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">counts from dlq_records and raw_telemetry, live run</text>
+</svg>

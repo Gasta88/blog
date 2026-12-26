@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="400" viewBox="0 0 740 400" role="img" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<title>The corrupted rows, plotted</title>
+<desc>A longitude and latitude plane spanning the Gulf of Guinea to Kenya. Three real pump sites cluster at the right; eight rows from the corrupted-location fault are plotted at latitude zero, longitude zero, off the coast of Ghana.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#5b7a94"/></marker></defs>
+<rect width="740" height="400" fill="#fbfaf7"/>
+<line x1="100.2" y1="52.0" x2="100.2" y2="316.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="100.2" y="338.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">-10°</text>
+<line x1="211.3" y1="52.0" x2="211.3" y2="316.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="211.3" y="338.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0°</text>
+<line x1="322.4" y1="52.0" x2="322.4" y2="316.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="322.4" y="338.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">10°</text>
+<line x1="433.4" y1="52.0" x2="433.4" y2="316.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="433.4" y="338.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">20°</text>
+<line x1="544.5" y1="52.0" x2="544.5" y2="316.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="544.5" y="338.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">30°</text>
+<line x1="655.6" y1="52.0" x2="655.6" y2="316.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="655.6" y="338.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">40°</text>
+<line x1="78.0" y1="316.0" x2="700.0" y2="316.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="68.0" y="320.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">-8°</text>
+<line x1="78.0" y1="228.0" x2="700.0" y2="228.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="68.0" y="232.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">-4°</text>
+<line x1="78.0" y1="140.0" x2="700.0" y2="140.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="68.0" y="144.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0°</text>
+<line x1="78.0" y1="52.0" x2="700.0" y2="52.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="68.0" y="56.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">4°</text>
+<line x1="78.0" y1="140.0" x2="700.0" y2="140.0" stroke="#e3ded4" stroke-width="1.4"/>
+<line x1="211.3" y1="52.0" x2="211.3" y2="316.0" stroke="#e3ded4" stroke-width="1.4"/>
+<circle cx="620.2" cy="168.3" r="8.5" fill="#fbfaf7" fill-opacity="1.00" stroke="none" stroke-width="0"/>
+<circle cx="620.2" cy="168.3" r="5.5" fill="#2f5d7c" fill-opacity="1.00" stroke="none" stroke-width="0"/>
+<text x="633.2" y="173.3" font-size="14" font-weight="600" fill="#2f5d7c" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif" style="paint-order:stroke; stroke:#fbfaf7; stroke-width:4px">Nairobi</text>
+<circle cx="597.5" cy="142.0" r="8.5" fill="#fbfaf7" fill-opacity="1.00" stroke="none" stroke-width="0"/>
+<circle cx="597.5" cy="142.0" r="5.5" fill="#2f5d7c" fill-opacity="1.00" stroke="none" stroke-width="0"/>
+<text x="610.5" y="147.0" font-size="14" font-weight="600" fill="#2f5d7c" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif" style="paint-order:stroke; stroke:#fbfaf7; stroke-width:4px">Kisumu</text>
+<circle cx="651.9" cy="229.0" r="8.5" fill="#fbfaf7" fill-opacity="1.00" stroke="none" stroke-width="0"/>
+<circle cx="651.9" cy="229.0" r="5.5" fill="#2f5d7c" fill-opacity="1.00" stroke="none" stroke-width="0"/>
+<text x="664.9" y="234.0" font-size="14" font-weight="600" fill="#2f5d7c" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif" style="paint-order:stroke; stroke:#fbfaf7; stroke-width:4px">Mombasa</text>
+<circle cx="211.3" cy="140.0" r="11.0" fill="#c92a2a" fill-opacity="0.25" stroke="none" stroke-width="0"/>
+<circle cx="211.3" cy="140.0" r="6.0" fill="#c92a2a" fill-opacity="1.00" stroke="none" stroke-width="0"/>
+<text x="195.3" y="128.0" font-size="14.5" font-weight="600" fill="#c92a2a" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif" style="paint-order:stroke; stroke:#fbfaf7; stroke-width:4px">8 rows at 0, 0</text>
+<text x="195.3" y="148.0" font-size="13" font-weight="400" fill="#5f5b54" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">region NULL</text>
+<text x="700.0" y="384.0" font-size="13" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Gulf of Guinea — no pumps here</text>
+</svg>
