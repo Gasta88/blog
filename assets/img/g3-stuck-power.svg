@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="352" viewBox="0 0 740 352" role="img" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<title>The only trace of a stuck sensor is the ratio it claims</title>
+<desc>Panel efficiency, solar power divided by irradiance, per pump per minute. All three pumps sit in a tight band near 0.41. Kisumu jumps to about 0.69 while the announced stuck-sensor loop runs, Mombasa jumps the same way during the silent variant, and Nairobi dips toward zero during the pump-offline batch.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#5b7a94"/></marker></defs>
+<rect width="740" height="352" fill="#fbfaf7"/>
+<line x1="78.0" y1="292.0" x2="556.0" y2="292.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="68.0" y="296.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.0</text>
+<line x1="78.0" y1="246.0" x2="556.0" y2="246.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="68.0" y="250.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.2</text>
+<line x1="78.0" y1="200.0" x2="556.0" y2="200.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="68.0" y="204.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.4</text>
+<line x1="78.0" y1="154.0" x2="556.0" y2="154.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="68.0" y="158.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.6</text>
+<line x1="78.0" y1="108.0" x2="556.0" y2="108.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="68.0" y="112.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">0.8</text>
+<line x1="78.0" y1="62.0" x2="556.0" y2="62.0" stroke="#eeeae1" stroke-width="1"/>
+<text x="68.0" y="66.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">1.0</text>
+<text x="68.0" y="42.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">power /</text>
+<text x="68.0" y="56.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">irradiance</text>
+<line x1="78.0" y1="292.0" x2="556.0" y2="292.0" stroke="#e3ded4" stroke-width="1"/>
+<line x1="78.0" y1="62.0" x2="556.0" y2="62.0" stroke="#5f5b54" stroke-width="1.2" stroke-dasharray="5,4"/>
+<text x="556.0" y="53.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">1.0 = a panel at full efficiency</text>
+<rect x="366.0" y="62.0" width="193.0" height="230.0" rx="4" fill="#9a6414" stroke="none" fill-opacity="0.12"/>
+<rect x="532.2" y="62.0" width="26.8" height="230.0" rx="4" fill="#c92a2a" stroke="none" fill-opacity="0.12"/>
+<polyline points="78.0,197.5 98.8,198.6 119.6,198.2 140.3,198.7 161.1,198.7 181.9,249.5 202.7,213.3 223.5,113.1 244.3,196.3 265.0,199.5 285.8,197.5 306.6,197.6 327.4,197.3 348.2,197.0 369.0,197.2 389.7,197.6 410.5,197.8 431.3,198.6 452.1,195.7 472.9,198.3 493.7,198.1 514.4,198.3 535.2,197.2 556.0,199.1" fill="none" stroke="#2f5d7c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="78.0,197.2 98.8,199.1 119.6,200.1 140.3,198.5 161.1,199.6 181.9,199.6 202.7,197.3 223.5,199.0 244.3,200.4 265.0,200.0 285.8,199.1 306.6,199.2 327.4,198.3 348.2,198.3 369.0,171.0 389.7,133.3 410.5,128.0 431.3,132.0 452.1,132.9 472.9,130.1 493.7,133.9 514.4,129.5 535.2,133.5 556.0,168.7" fill="none" stroke="#c92a2a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="78.0,198.6 98.8,196.4 119.6,195.6 140.3,196.5 161.1,197.6 181.9,196.0 202.7,197.4 223.5,198.0 244.3,197.9 265.0,196.3 285.8,198.1 306.6,197.6 327.4,199.1 348.2,197.2 369.0,197.0 389.7,198.0 410.5,198.1 431.3,198.2 452.1,195.8 472.9,196.7 493.7,197.1 514.4,199.1 535.2,135.6 556.0,175.4" fill="none" stroke="#3f7a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="572.0" y1="87.0" x2="594.0" y2="87.0" stroke="#2f5d7c" stroke-width="2.6"/>
+<text x="600.0" y="92.0" font-size="14" font-weight="600" fill="#2f5d7c" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Nairobi</text>
+<line x1="572.0" y1="114.0" x2="594.0" y2="114.0" stroke="#c92a2a" stroke-width="2.6"/>
+<text x="600.0" y="119.0" font-size="14" font-weight="600" fill="#c92a2a" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Kisumu</text>
+<line x1="572.0" y1="141.0" x2="594.0" y2="141.0" stroke="#3f7a52" stroke-width="2.6"/>
+<text x="600.0" y="146.0" font-size="14" font-weight="600" fill="#3f7a52" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">Mombasa</text>
+<text x="84.0" y="221.7" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif" style="paint-order:stroke; stroke:#fbfaf7; stroke-width:5px">normal band 0.41</text>
+<text x="191.9" y="254.3" font-size="14" font-weight="600" fill="#2f5d7c" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">pump_offline batch</text>
+<rect x="78.0" y="306.0" width="13.0" height="13.0" rx="3" fill="#9a6414" stroke="none" fill-opacity="0.35"/>
+<text x="97.0" y="317.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">announced: DEGRADED + 9030</text>
+<rect x="310.0" y="306.0" width="13.0" height="13.0" rx="3" fill="#c92a2a" stroke="none" fill-opacity="0.35"/>
+<text x="329.0" y="317.0" font-size="14" font-weight="400" fill="#5f5b54" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">silent: error_code 0</text>
+<text x="78.0" y="340.0" font-size="12.5" font-weight="400" fill="#8a857c" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">one-minute means: the loops interleave with normal readings, so 0.69 is a blend of 1.00 fault rows and 0.41 normal rows</text>
+</svg>
